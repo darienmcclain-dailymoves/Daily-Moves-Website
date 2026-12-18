@@ -1,0 +1,1 @@
+ALTER TABLE public.resources ADD COLUMN icon text DEFAULT NULL;

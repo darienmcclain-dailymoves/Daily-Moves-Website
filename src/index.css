@@ -1,0 +1,343 @@
+@import url('https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Inter:wght@300;400;500;600;700&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Daily Moves Design System - Liquid Glass + 90s Nike */
+
+@layer base {
+  :root {
+    /* Core Colors - Clean athletic base */
+    --background: 0 0% 100%;
+    --foreground: 0 0% 5%;
+    
+    /* Primary - Bold Nike-inspired orange/coral */
+    --primary: 14 100% 57%;
+    --primary-foreground: 0 0% 100%;
+    
+    /* Secondary - Deep athletic navy */
+    --secondary: 220 50% 15%;
+    --secondary-foreground: 0 0% 98%;
+    
+    /* Muted - Soft athletic gray */
+    --muted: 220 14% 96%;
+    --muted-foreground: 220 10% 40%;
+    
+    /* Accent - Electric blue for highlights */
+    --accent: 210 100% 50%;
+    --accent-foreground: 0 0% 100%;
+    
+    /* Card - Glass effect base */
+    --card: 0 0% 100%;
+    --card-foreground: 0 0% 5%;
+    
+    /* Popover */
+    --popover: 0 0% 100%;
+    --popover-foreground: 0 0% 5%;
+    
+    /* Border & Input */
+    --border: 220 13% 91%;
+    --input: 220 13% 91%;
+    --ring: 14 100% 57%;
+    
+    /* Destructive */
+    --destructive: 0 84% 60%;
+    --destructive-foreground: 0 0% 100%;
+    
+    /* Sidebar */
+    --sidebar-background: 0 0% 100%;
+    --sidebar-foreground: 0 0% 5%;
+    --sidebar-primary: 14 100% 57%;
+    --sidebar-primary-foreground: 0 0% 100%;
+    --sidebar-accent: 220 14% 96%;
+    --sidebar-accent-foreground: 0 0% 5%;
+    --sidebar-border: 220 13% 91%;
+    --sidebar-ring: 14 100% 57%;
+    
+    /* Daily Moves Custom Tokens */
+    --glass: 0 0% 100% / 0.7;
+    --glass-border: 0 0% 100% / 0.2;
+    --glass-highlight: 0 0% 100% / 0.5;
+    --glass-shadow: 220 50% 15% / 0.1;
+    
+    --radius: 1rem;
+  }
+
+  .dark {
+    /* Dark Mode - Premium athletic dark */
+    --background: 220 20% 6%;
+    --foreground: 0 0% 98%;
+    
+    --primary: 14 100% 57%;
+    --primary-foreground: 0 0% 100%;
+    
+    --secondary: 220 20% 15%;
+    --secondary-foreground: 0 0% 98%;
+    
+    --muted: 220 20% 12%;
+    --muted-foreground: 220 10% 60%;
+    
+    --accent: 210 100% 55%;
+    --accent-foreground: 0 0% 100%;
+    
+    --card: 220 20% 10%;
+    --card-foreground: 0 0% 98%;
+    
+    --popover: 220 20% 10%;
+    --popover-foreground: 0 0% 98%;
+    
+    --border: 220 20% 18%;
+    --input: 220 20% 18%;
+    --ring: 14 100% 57%;
+    
+    --destructive: 0 84% 60%;
+    --destructive-foreground: 0 0% 100%;
+    
+    --sidebar-background: 220 20% 8%;
+    --sidebar-foreground: 0 0% 98%;
+    --sidebar-primary: 14 100% 57%;
+    --sidebar-primary-foreground: 0 0% 100%;
+    --sidebar-accent: 220 20% 15%;
+    --sidebar-accent-foreground: 0 0% 98%;
+    --sidebar-border: 220 20% 18%;
+    --sidebar-ring: 14 100% 57%;
+    
+    /* Glass for dark mode */
+    --glass: 220 20% 12% / 0.8;
+    --glass-border: 0 0% 100% / 0.1;
+    --glass-highlight: 0 0% 100% / 0.05;
+    --glass-shadow: 0 0% 0% / 0.3;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+  
+  body {
+    @apply bg-background text-foreground antialiased;
+    font-family: 'Inter', system-ui, sans-serif;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+  
+  /* 90s Nike Bold Headlines */
+  h1, h2, h3, .headline {
+    font-family: 'Bebas Neue', 'Impact', sans-serif;
+    letter-spacing: 0.02em;
+    text-transform: uppercase;
+  }
+}
+
+@layer components {
+  /* Liquid Glass Card */
+  .glass-card {
+    @apply relative overflow-hidden rounded-2xl;
+    background: hsl(var(--glass));
+    backdrop-filter: blur(20px);
+    -webkit-backdrop-filter: blur(20px);
+    border: 1px solid hsl(var(--glass-border));
+    box-shadow: 
+      0 8px 32px hsl(var(--glass-shadow)),
+      inset 0 1px 0 hsl(var(--glass-highlight));
+  }
+  
+  .glass-card::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    height: 1px;
+    background: linear-gradient(90deg, transparent, hsl(var(--glass-highlight)), transparent);
+  }
+  
+  /* Glass Surface - lighter variant */
+  .glass-surface {
+    @apply relative overflow-hidden;
+    background: hsl(var(--glass));
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+  }
+  
+  /* Athletic Button - Bold Nike style */
+  .btn-athletic {
+    @apply inline-flex items-center justify-center gap-2 px-6 py-3 font-semibold uppercase tracking-wide transition-all duration-200;
+    @apply bg-primary text-primary-foreground rounded-full;
+    @apply hover:scale-105 hover:shadow-lg active:scale-95;
+    font-family: 'Inter', sans-serif;
+    font-weight: 600;
+    letter-spacing: 0.05em;
+  }
+  
+  .btn-athletic-outline {
+    @apply inline-flex items-center justify-center gap-2 px-6 py-3 font-semibold uppercase tracking-wide transition-all duration-200;
+    @apply bg-transparent text-foreground border-2 border-foreground rounded-full;
+    @apply hover:bg-foreground hover:text-background active:scale-95;
+    font-family: 'Inter', sans-serif;
+    font-weight: 600;
+    letter-spacing: 0.05em;
+  }
+  
+  /* Hero Overlay Gradient */
+  .hero-overlay {
+    background: linear-gradient(
+      180deg,
+      hsl(0 0% 0% / 0.4) 0%,
+      hsl(0 0% 0% / 0.1) 30%,
+      transparent 50%,
+      hsl(0 0% 0% / 0.2) 80%,
+      hsl(0 0% 0% / 0.6) 100%
+    );
+  }
+  
+  /* Tab Bar Glass */
+  .tab-bar-glass {
+    @apply fixed bottom-0 left-0 right-0 z-50;
+    background: hsl(var(--glass));
+    backdrop-filter: blur(24px) saturate(180%);
+    -webkit-backdrop-filter: blur(24px) saturate(180%);
+    border-top: 1px solid hsl(var(--glass-border));
+    padding-bottom: env(safe-area-inset-bottom);
+  }
+  
+  /* Product Card Hover */
+  .product-card {
+    @apply relative overflow-hidden rounded-xl transition-all duration-300;
+    @apply hover:shadow-xl hover:-translate-y-1;
+  }
+  
+  /* Athletic Badge */
+  .badge-athletic {
+    @apply inline-flex items-center px-3 py-1 text-xs font-bold uppercase tracking-wider rounded-full;
+    @apply bg-primary/10 text-primary;
+  }
+  
+  /* Video Overlay Controls */
+  .video-overlay {
+    @apply absolute inset-0 flex items-end p-4;
+    background: linear-gradient(0deg, hsl(0 0% 0% / 0.6) 0%, transparent 50%);
+  }
+  
+  /* Athlete Card */
+  .athlete-card {
+    @apply relative aspect-[3/4] overflow-hidden rounded-2xl;
+    @apply transition-transform duration-300 hover:scale-[1.02];
+  }
+  
+  /* Category Tile */
+  .category-tile {
+    @apply relative aspect-square overflow-hidden rounded-xl;
+    @apply transition-all duration-300 hover:shadow-2xl;
+  }
+  
+  .category-tile::after {
+    content: '';
+    @apply absolute inset-0;
+    background: linear-gradient(180deg, transparent 40%, hsl(0 0% 0% / 0.7) 100%);
+  }
+  
+  /* Hide scrollbar but keep functionality */
+  .scrollbar-hide {
+    -ms-overflow-style: none;
+    scrollbar-width: none;
+  }
+  
+  .scrollbar-hide::-webkit-scrollbar {
+    display: none;
+  }
+  
+  /* Safe area padding for mobile */
+  .safe-bottom {
+    padding-bottom: calc(5rem + env(safe-area-inset-bottom));
+  }
+  
+  .safe-top {
+    padding-top: env(safe-area-inset-top);
+  }
+}
+
+@layer utilities {
+  /* Text Shadow for readability on images */
+  .text-shadow {
+    text-shadow: 0 2px 4px hsl(0 0% 0% / 0.3);
+  }
+  
+  .text-shadow-lg {
+    text-shadow: 0 4px 8px hsl(0 0% 0% / 0.4);
+  }
+  
+  /* Aspect ratios */
+  .aspect-product {
+    aspect-ratio: 3/4;
+  }
+  
+  .aspect-hero {
+    aspect-ratio: 9/16;
+  }
+  
+  .aspect-athlete {
+    aspect-ratio: 3/4;
+  }
+  
+  /* Locker Room Theme - Streak Animations */
+  .streak-flame {
+    animation: flame-pulse 1.5s ease-in-out infinite;
+  }
+  
+  @keyframes flame-pulse {
+    0%, 100% { 
+      transform: scale(1); 
+      filter: brightness(1);
+    }
+    50% { 
+      transform: scale(1.15); 
+      filter: brightness(1.2);
+    }
+  }
+  
+  /* Goal Hit Animation */
+  .goal-hit {
+    animation: goal-hit 0.5s ease-out forwards;
+  }
+  
+  @keyframes goal-hit {
+    0% { 
+      transform: scale(0.8); 
+      opacity: 0; 
+    }
+    50% { 
+      transform: scale(1.2); 
+      opacity: 1; 
+    }
+    100% { 
+      transform: scale(1); 
+      opacity: 1; 
+    }
+  }
+  
+  /* Varsity accent for headers */
+  .varsity-accent {
+    text-shadow: 2px 2px 0 hsl(var(--primary) / 0.3);
+  }
+  
+  /* Locker Room Background */
+  .locker-room-bg {
+    position: relative;
+  }
+  
+  .locker-room-bg::before {
+    content: '';
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(
+      135deg,
+      hsl(25 20% 8% / 0.03) 0%,
+      transparent 50%,
+      hsl(25 20% 8% / 0.03) 100%
+    );
+    pointer-events: none;
+  }
+}
