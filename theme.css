@@ -1,0 +1,70 @@
+/* dailymoves.co theme: dark charcoal, orange, Bebas Neue + Inter, pill buttons, rounded cards */
+:root{color-scheme:dark;--bg:#0f1115;--bg2:#0a0b0e;--card:#171a21;--card2:#1e222b;--line:#262a33;--org:#ff5a1f;--txt:#f2f2f2;--mut:#a3a8b3;--red:#ff5a1f;--gry:#8b909b}
+:root[data-theme=dark],:root[data-theme=light]{color-scheme:dark}
+body{background:var(--bg);color:var(--txt)}
+h1,h2,h3,.big58,.facts b,.why b,.steps b,.join b,.tile.cta b{font-family:"Bebas Neue",Impact,"Arial Narrow",sans-serif;text-transform:uppercase;letter-spacing:.01em;font-weight:400}
+.dark{background:var(--bg2);color:var(--txt)}
+.redb{background:var(--org);color:var(--bg2)}
+.redb .kick{color:var(--bg2)}
+.kick{color:var(--org);text-transform:uppercase;letter-spacing:.06em;font-size:13px}
+.ph{color:var(--gry)}
+.redb .ph{color:#2a1208}
+.btn{border-radius:999px;text-transform:uppercase;letter-spacing:.04em;gap:10px;font-weight:700}
+.btn::after{content:"";width:7px;height:7px;border-top:2px solid currentColor;border-right:2px solid currentColor;transform:rotate(45deg);margin-left:2px}
+.btn.solid,.btn.ink{background:var(--org);border-color:var(--org);color:#fff}
+.redb .btn.ink{background:var(--bg2);border-color:var(--bg2);color:#fff}
+.btn:not(.solid):not(.ink){border-color:#ffffff55}
+/* nav */
+nav{background:var(--bg2);border-bottom:1px solid var(--line)}
+nav .wrap{height:72px}
+.logo{font-family:Poppins,"Inter",sans-serif;font-weight:700;font-size:26px;letter-spacing:-.02em;display:inline-flex;align-items:center;gap:10px;text-decoration:none}
+.logo .mk{width:34px;height:30px;flex:none}
+.links a{text-transform:uppercase;font-size:14px;letter-spacing:.06em;font-weight:500;opacity:.75;padding:6px 0;border-bottom:2px solid transparent}
+.links a:hover{color:#fff;opacity:1}
+.links a[aria-current]{opacity:1;color:#fff!important;border-bottom-color:var(--org)}
+nav .btn{min-height:40px}
+nav .btn::after{display:none}
+/* marquee */
+.marq{background:var(--org);color:#fff;overflow:hidden;white-space:nowrap;font-weight:700;font-size:14px;text-transform:uppercase;letter-spacing:.04em;padding:8px 0}
+.marq div{display:inline-flex;gap:56px;padding-right:56px;animation:mq 30s linear infinite}
+@keyframes mq{to{transform:translateX(-50%)}}
+/* content */
+.head p,.prod p,.item p,.mover p{color:var(--mut)}
+.prod,.item,.mover{background:var(--card);border-radius:14px;overflow:hidden}
+.prod .pic,.item .pic,.mover .pic{background:radial-gradient(circle at 50% 40%,#30353f,#1a1d24 70%)}
+.prod .body,.item .body,.mover .body{background:var(--card);border:0;border-top:1px solid var(--line)}
+.chips span{border-color:var(--line);border-radius:999px;color:var(--mut)}
+.tag{background:var(--org);color:#fff;border-radius:999px}
+.ticker{color:var(--mut)}
+.ticker span::before{border-radius:50%}
+.card{background:var(--card);border-radius:14px}
+.card li{border-color:var(--line)}
+.card.soon{background:transparent;color:var(--txt);border:2px dashed var(--line)}
+.card.soon li{border-color:var(--line)}
+.card.soon .k,.card .k{color:var(--org)}
+.big58 small,.story p strong,.facts b{color:var(--txt)}
+.facts{border-color:var(--line)}
+.tile{border-radius:14px}
+.tile span{border-radius:999px;background:var(--bg2)}
+.redb .tile.cta,.tile.cta{background:var(--bg2);color:var(--txt)}
+.tile.cta p{color:var(--mut)}
+input[type=email]{background:transparent;color:var(--txt);border:0;border-bottom:1px solid #5a5f6a;border-radius:0}
+input[type=email]::placeholder{color:var(--gry)}
+form .btn{margin-left:12px}
+.filters button{border-radius:999px;background:transparent;color:var(--txt);border-color:var(--line)}
+.filters button[aria-pressed=true]{background:var(--org);border-color:var(--org);color:#fff}
+.item select{background:var(--card2);color:var(--txt);border:1px solid var(--line);border-radius:999px;padding:0 16px}
+.bag{border-radius:14px;border-color:var(--org);background:var(--bg2)}
+.steps{border-top-color:var(--org)}
+.steps p,.join p{color:var(--mut)}
+.clip{border-radius:12px}
+.clip span{border-radius:999px}
+.why p{color:var(--bg2)}
+/* footer like dailymoves.co: orange */
+footer.band.dark{background:var(--org);color:var(--bg2)}
+footer h4{color:var(--bg2);font-family:"Bebas Neue",Impact,sans-serif;font-weight:400;font-size:20px;letter-spacing:.03em}
+footer a,footer p{color:var(--bg2)!important}
+footer a:hover{text-decoration:underline}
+footer .base{border-color:#0a0b0e33;color:var(--bg2)}
+.media-link{border-color:var(--bg2);border-radius:999px;padding:8px 16px}
+@media (prefers-reduced-motion:reduce){.marq div{animation:none}}
