@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Daily Moves shop</title>
+<meta name="claude:search" content="The lifestyle shop for Daily Moves. Browse everyday tees and the Daily Moves journal, filter by type, pick a size and add to a bag. Dark Liquid Glass style with frosted panels and Poppins type.">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&family=Montserrat:wght@600;800&family=Anton&family=Inter:wght@400;500;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="site.css"><style>.shophero{display:flex;justify-content:space-between;align-items:end;gap:24px;flex-wrap:wrap}
+.shophero h1{font-size:clamp(56px,9vw,120px);line-height:.92}
+.shophero p{color:#d6d6d6;max-width:46ch;margin:0}
+.filters{display:flex;gap:10px;flex-wrap:wrap;margin-bottom:28px}
+.filters button{min-height:44px;padding:0 18px;border:2px solid var(--blk);background:var(--wht);font:700 15px Inter,sans-serif;cursor:pointer;color:var(--blk)}
+.filters button[aria-pressed=true]{background:var(--blk);color:var(--wht)}
+.pgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,270px),1fr));gap:clamp(14px,2vw,24px)}
+.item{background:var(--off);display:flex;flex-direction:column}
+.item .pic{aspect-ratio:1;display:grid;place-items:center;position:relative}
+.item .pic svg{width:72%}
+.item .body{background:var(--wht);border:2px solid var(--off);border-top:0;padding:20px;display:flex;flex-direction:column;gap:12px;flex:1}
+.item h3{font-size:26px}
+.item p{margin:0;color:#333;font-size:15px}
+.item .row{display:flex;gap:10px;margin-top:auto;flex-wrap:wrap}
+.item select{min-height:48px;font:16px Inter,sans-serif;border:2px solid var(--blk);border-radius:0;padding:0 10px;background:var(--wht);color:var(--blk);flex:1 1 90px}
+.item .btn{flex:1 1 140px}
+.bag{position:fixed;right:16px;bottom:16px;background:var(--blk);color:var(--wht);padding:14px 18px;font-weight:800;z-index:20;border:2px solid var(--red);max-width:calc(100vw - 32px)}
+.bag small{display:block;font-weight:500;color:#bdbdbd;font-size:13px}
+.anchor{scroll-margin-top:80px}
+.why{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
+.why b{font-family:Anton,Impact,sans-serif;font-weight:400;font-size:28px;display:block;margin-bottom:6px}
+.why p{margin:0;color:#1a1a1a}
+@media(max-width:760px){.why{grid-template-columns:1fr}}</style><link rel="stylesheet" href="glass.css"></head><body>
+<nav aria-label="Main"><div class="brands" aria-label="Daily Moves sections"><a href="index.html" aria-current=page>Daily Moves</a><a href="hoops.html">Daily Moves Hoops</a><a href="media.html">Daily Moves Media</a></div><div class="wrap"><a class="logo" href="index.html">DAILY<b>MOVES</b></a><div class="links"><a href="shop.html" aria-current=page>Shop</a><a href="shop.html#journal">Journal</a><a href="index.html#story">Story</a><a href="movers.html">The Movers</a></div><a class="btn solid" href="shop.html">Shop now</a></div></nav>
+<header class="band dark"><div class="wrap shophero"><div><p class="kick">Shop</p><h1>Wear the<br>work.</h1></div><p>Shirts and journals for people who show up every day. On the court, at the job, in the gym, wherever you put in work. Playing ball? Basketball gear lives at <a href="hoops.html" style="color:var(--red)">Daily Moves Hoops</a>.</p></div></header>
+<section class="band"><div class="wrap">
+<span id="shirts" class="anchor"></span><span id="journal" class="anchor"></span>
+<div class="filters" role="group" aria-label="Filter products"><button type="button" data-f="all" aria-pressed="true">All</button><button type="button" data-f="shirts" aria-pressed="false">Shirts</button><button type="button" data-f="journal" aria-pressed="false">Journal</button></div>
+<div class="pgrid" id="grid"><article class="item" data-cat="shirts"><div class="pic"><svg viewBox="0 0 300 260" aria-hidden="true"><path d="M95 20 L60 32 L10 72 L38 118 L70 98 L70 248 L230 248 L230 98 L262 118 L290 72 L240 32 L205 20 Q150 58 95 20Z" fill="#0c0c0c"/><path d="M230 98 L230 248 L206 248 L214 104Z" fill="#000" opacity=".15"/><text x="150" y="132" text-anchor="middle" font-family="Anton,Impact,sans-serif" font-size="30" fill="#fff">DAILY</text><text x="150" y="166" text-anchor="middle" font-family="Anton,Impact,sans-serif" font-size="30" fill="#ff3b1f">MOVES</text></svg></div><div class="body"><div style="display:flex;justify-content:space-between;gap:10px;align-items:baseline"><h3>Daily Moves Tee · Black</h3><span class="price">Price TBD</span></div><p>The everyday tee. Gym, street, travel day. Wear the mindset.</p><div class="row"><label for="size0" style="position:absolute;left:-9999px">Size</label><select id="size0"><option>S</option><option selected>M</option><option>L</option><option>XL</option><option>XXL</option></select><button class="btn ink add" data-name="Daily Moves Tee · Black" type="button">Add to bag</button></div></div></article><article class="item" data-cat="shirts"><div class="pic"><svg viewBox="0 0 300 260" aria-hidden="true"><path d="M95 20 L60 32 L10 72 L38 118 L70 98 L70 248 L230 248 L230 98 L262 118 L290 72 L240 32 L205 20 Q150 58 95 20Z" fill="#ffffff"/><path d="M230 98 L230 248 L206 248 L214 104Z" fill="#000" opacity=".15"/><text x="150" y="132" text-anchor="middle" font-family="Anton,Impact,sans-serif" font-size="30" fill="#0c0c0c">DAILY</text><text x="150" y="166" text-anchor="middle" font-family="Anton,Impact,sans-serif" font-size="30" fill="#ff3b1f">MOVES</text></svg></div><div class="body"><div style="display:flex;justify-content:space-between;gap:10px;align-items:baseline"><h3>Daily Moves Tee · White</h3><span class="price">Price TBD</span></div><p>Same tee, clean white. Goes with everything you do.</p><div class="row"><label for="size1" style="position:absolute;left:-9999px">Size</label><select id="size1"><option>S</option><option selected>M</option><option>L</option><option>XL</option><option>XXL</option></select><button class="btn ink add" data-name="Daily Moves Tee · White" type="button">Add to bag</button></div></div></article><article class="item" data-cat="journal"><div class="pic"><svg viewBox="0 0 300 260" aria-hidden="true"><rect x="78" y="22" width="160" height="228" rx="6" fill="#000" opacity=".25"/><rect x="70" y="12" width="160" height="228" rx="6" fill="#0c0c0c"/><rect x="70" y="12" width="14" height="228" fill="#262626"/><rect x="200" y="12" width="9" height="228" fill="#ff3b1f"/><text x="146" y="104" text-anchor="middle" font-family="Anton,Impact,sans-serif" font-size="26" fill="#fff">DAILY</text><text x="146" y="134" text-anchor="middle" font-family="Anton,Impact,sans-serif" font-size="26" fill="#fff">MOVES</text><text x="146" y="164" text-anchor="middle" font-family="Inter,sans-serif" font-weight="700" font-size="11" fill="#bdbdbd">JOURNAL</text></svg></div><div class="body"><div style="display:flex;justify-content:space-between;gap:10px;align-items:baseline"><h3>Daily Moves Journal</h3><span class="price">Price TBD</span></div><p>Daily prompts to set goals, track the work and reset after bad days. For any goal, on or off the court.</p><div class="row"><button class="btn ink add" data-name="Daily Moves Journal" type="button">Add to bag</button></div></div></article></div>
+<p class="ph" style="margin-top:14px">Product drawings, prices and sizes are placeholders. Bag and checkout are not connected yet.</p>
+</div></section>
+<section class="band redb"><div class="wrap why">
+<div><b>Every day.</b><p>Not a season. Not a phase. A way you live.</p></div>
+<div><b>Built to last.</b><p>Made to get worn, washed and worn again.</p></div>
+<div><b>Mind and body.</b><p>The gear covers the body. The journal covers the rest.</p></div>
+</div></section>
+<div class="bag" id="bag" role="status" hidden></div>
+<footer class="band dark"><div class="wrap"><div class="cols">
+<div><a class="logo" href="index.html">DAILY<b>MOVES</b></a><p style="color:#a9a9a9;margin-top:12px;font-size:15px">Train different. Live different.</p></div>
+<div><h4>Daily Moves</h4><ul><li><a href="shop.html">Shop</a></li><li><a href="shop.html#journal">Journal</a></li><li><a href="movers.html">The Movers</a></li><li><a href="index.html#story">Story</a></li></ul></div>
+<div><h4>Daily Moves Hoops</h4><ul><li><a href="hoops.html#app">The app</a></li><li><a href="hoops.html#gear">Basketball gear</a></li><li><a href="hoops.html#training">Training</a></li><li><a href="https://www.instagram.com/dailymovesHoops">@dailymovesHoops</a></li></ul></div>
+<div><h4>Daily Moves Media</h4><ul><li><a href="media.html#services">Services</a></li><li><a href="media.html#work">Past work</a></li><li><a href="media.html#book">Book a call</a></li></ul></div>
+</div><div class="base"><span>© 2026 Daily Moves</span><span>dailymoves.co</span></div></div></footer>
+<script>{const g=document.getElementById('grid'),bag=document.getElementById('bag');let n=0;
+const show=f=>{document.querySelectorAll('.filters button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.f===f));g.querySelectorAll('.item').forEach(i=>i.hidden=!(f==='all'||i.dataset.cat===f))};
+document.querySelector('.filters').addEventListener('click',e=>{const b=e.target.closest('button');if(b)show(b.dataset.f)});
+const h=location.hash.slice(1);if(['shirts','journal'].includes(h))show(h);
+addEventListener('hashchange',()=>{const k=location.hash.slice(1);if(['shirts','journal'].includes(k))show(k)});
+g.addEventListener('click',e=>{const b=e.target.closest('.add');if(!b)return;n++;const s=b.parentElement.querySelector('select');bag.hidden=false;bag.textContent='';bag.append('Bag: '+n+' item'+(n>1?'s':''));const sm=document.createElement('small');sm.textContent='Added '+b.dataset.name+(s?' ('+s.value+')':'')+'. Preview only, checkout not connected.';bag.append(sm)});}</script>
+<script type="module">const h=self.claude?.hot,$=i=>document.getElementById(i),v=e=>/checkbox|radio/.test(e.type)?e.checked:e.value,was={},t={},L=new Promise(r=>addEventListener('DOMContentLoaded',r)).then(()=>document.querySelectorAll('input,textarea,select').forEach(e=>{if(/^[cr]|-o/.test(e.type)||!/[^a-z](file|select-m.*|pass(wd|words?|code|phrase|port)?|pwd|[a-z]*(secret|token)|(api|private)[\W_]*keys?|cc(n.*)?|(credit|debit)?card(n.*)?|cv[vc]|security[\W_]*(code|num.*)|ssn|iban|pin(code)?|t?otp|(account|routing)[\W_]*n(um(ber)?|o)|one-time)[^a-z]/i.test(['',e.type,e.id,e.name,e.autocomplete,e.ariaLabel,e.placeholder,e.labels?.[0]?.textContent,''].join().replace(/[A-Z]+/g,c=>' '+c)))was[e.id]=v(e)}));let n=0;for(const x of['keydown','pointerdown'])addEventListener(x,e=>e.isTrusted&&(n=0),true);addEventListener('input',e=>{t[e.target.id]=1;h?.snapshot(()=>({_:Object.keys(t).filter(i=>i in was&&$(i)).map(i=>[i,was[i],v($(i))]),n:n+1}))},true);h?.ready(async d=>{await L;if((n=d.n|0)<9)d._?.forEach(([i,a,b])=>{const e=$(i),c=e&&v(e);if(e&&was[i]===a&&c!==b)if(b===!!b)e.click();else if(e.value=b,e.value!==b)e.value=c;else for(const x of['input','change'])e.dispatchEvent(new Event(x,{bubbles:true}))})})</script>
+</body></html>

@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Daily Moves homepage</title>
+<meta name="claude:search" content="A one-scroll homepage draft for Daily Moves, an athlete apparel and mentality brand. It shows a hero with a sprinting athlete and a Train Different headline, links to shop, Hoops, Media and The Movers pages, and a switcher between the three Daily Moves sections, a shirt and journal shop row, a founder story, training booking and programs, a community gallery and an email signup. Dark Liquid Glass look with frosted panels, red glow and Poppins type, like a sports apparel landing page.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&family=Montserrat:wght@600;800&family=Anton&family=Inter:wght@400;500;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="site.css"><link rel="stylesheet" href="glass.css">
+</head>
+<body>
+
+<nav aria-label="Main"><div class="brands" aria-label="Daily Moves sections"><a href="index.html" aria-current=page>Daily Moves</a><a href="hoops.html">Daily Moves Hoops</a><a href="media.html">Daily Moves Media</a></div><div class="wrap"><a class="logo" href="index.html">DAILY<b>MOVES</b></a><div class="links"><a href="shop.html">Shop</a><a href="shop.html#journal">Journal</a><a href="index.html#story">Story</a><a href="movers.html">The Movers</a></div><a class="btn solid" href="shop.html">Shop now</a></div></nav>
+
+<!-- 1. HERO -->
+<header id="top" class="band dark">
+  <div class="wrap hero">
+    <div>
+      <p class="kick">Daily Moves · Athlete gear and mentality</p>
+      <h1>Train<br>Different.</h1>
+      <p class="sub">Built by a 5'8" hooper who made it pro by out-working everybody in the gym. Daily Moves is for anyone who shows up every day. Wear it, write it, live it.</p>
+      <div class="ctas">
+        <a class="btn solid" href="#shop">Shop now</a>
+        <a class="btn" href="hoops.html">Daily Moves Hoops</a>
+      </div>
+      <div class="ticker"><span>Hoops</span><span>Football</span><span>Track</span><span>Soccer</span><span>Every sport</span></div>
+    </div>
+    <div class="art" aria-label="Illustration: athlete sprinting in a Daily Moves shirt">
+      <svg viewBox="0 0 600 620" role="img">
+        <defs>
+          <radialGradient id="glow" cx="50%" cy="45%" r="55%"><stop offset="0" stop-color="#ff3b1f"/><stop offset="1" stop-color="#b3200b"/></radialGradient>
+          <linearGradient id="floor" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1d1d1d"/><stop offset="1" stop-color="#0c0c0c"/></linearGradient>
+          <linearGradient id="shirt" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#d9d9d9"/></linearGradient>
+        </defs>
+        <circle cx="320" cy="270" r="230" fill="url(#glow)"/>
+        <circle cx="320" cy="270" r="230" fill="none" stroke="#ff6a52" stroke-width="2" opacity=".5"/>
+        <rect x="0" y="500" width="600" height="120" fill="url(#floor)"/>
+        <path d="M0 500H600" stroke="#ff3b1f" stroke-width="4"/>
+        <path d="M60 560H540M150 600H450" stroke="#2a2a2a" stroke-width="3"/>
+        <!-- speed lines -->
+        <g stroke="#0c0c0c" stroke-width="8" stroke-linecap="round" opacity=".55">
+          <path d="M40 250H170"/><path d="M70 300H200"/><path d="M30 350H150"/>
+        </g>
+        <!-- shadow -->
+        <ellipse cx="320" cy="508" rx="170" ry="14" fill="#000" opacity=".6"/>
+        <!-- back arm -->
+        <path d="M318 218 L262 268 L228 316" fill="none" stroke="#6b3e26" stroke-width="30" stroke-linecap="round" stroke-linejoin="round"/>
+        <path d="M318 218 L282 250" fill="none" stroke="#cfcfcf" stroke-width="40" stroke-linecap="round"/>
+        <!-- back leg -->
+        <path d="M300 352 L232 410 L170 438" fill="none" stroke="#6b3e26" stroke-width="36" stroke-linecap="round" stroke-linejoin="round"/>
+        <path d="M300 352 L250 395" fill="none" stroke="#1c1c1c" stroke-width="48" stroke-linecap="round"/>
+        <path d="M142 420 q-14 18 -6 34 l52 -6 q8 -14 -6 -30 z" fill="#ff3b1f"/>
+        <path d="M136 454 l52 -6" stroke="#fff" stroke-width="5"/>
+        <!-- front leg -->
+        <path d="M330 356 L410 400 L398 482" fill="none" stroke="#7a4730" stroke-width="38" stroke-linecap="round" stroke-linejoin="round"/>
+        <path d="M330 356 L392 390" fill="none" stroke="#262626" stroke-width="52" stroke-linecap="round"/>
+        <path d="M376 476 h54 q18 0 20 20 v6 h-80 q-6 -14 6 -26 z" fill="#ff3b1f"/>
+        <path d="M370 502 h80" stroke="#fff" stroke-width="5"/>
+        <!-- shorts -->
+        <path d="M278 330 L352 336 L362 382 L300 392 L272 372 Z" fill="#1c1c1c"/>
+        <!-- torso shirt -->
+        <path d="M312 196 Q350 182 392 206 L372 300 L356 344 Q318 352 278 338 L292 268 Z" fill="url(#shirt)"/>
+        <path d="M372 300 L356 344 Q330 350 318 348 L340 296 Z" fill="#c4c4c4"/>
+        <text x="322" y="286" font-family="Anton,Impact,sans-serif" font-size="30" fill="#0c0c0c" transform="rotate(14 330 280)">DM</text>
+        <!-- neck + head -->
+        <path d="M368 192 L384 170" stroke="#7a4730" stroke-width="24" stroke-linecap="round"/>
+        <circle cx="398" cy="148" r="32" fill="#7a4730"/>
+        <path d="M368 140 q8 -34 46 -28 q20 6 16 26 q-20 -10 -62 2z" fill="#151515"/>
+        <path d="M424 150 q6 6 4 14" stroke="#5a3220" stroke-width="4" fill="none" stroke-linecap="round"/>
+        <!-- front arm -->
+        <path d="M386 214 L440 262 L486 222" fill="none" stroke="#7a4730" stroke-width="30" stroke-linecap="round" stroke-linejoin="round"/>
+        <path d="M386 214 L418 244" fill="none" stroke="url(#shirt)" stroke-width="42" stroke-linecap="round"/>
+        <circle cx="490" cy="218" r="17" fill="#7a4730"/>
+        <!-- light edge -->
+        <path d="M392 206 L374 296" stroke="#fff" stroke-width="3" opacity=".8"/>
+      </svg>
+    </div>
+  </div>
+</header>
+
+<!-- 2. SHOP: SHIRTS + JOURNAL -->
+<section id="shop" class="band">
+  <div class="wrap">
+    <div class="head">
+      <div><p class="kick">The gear</p><h2>Wear it. Write it. Work.</h2></div>
+      <p>Two things you need every day: something to sweat in, and somewhere to get your head right.</p>
+    </div>
+    <div class="shop">
+      <article class="prod">
+        <div class="pic">
+          <span class="tag">Performance tee</span>
+          <svg viewBox="0 0 300 260" aria-label="Daily Moves shirt">
+            <path d="M95 20 L60 32 L10 72 L38 118 L70 98 L70 248 L230 248 L230 98 L262 118 L290 72 L240 32 L205 20 Q150 58 95 20Z" fill="#0c0c0c"/>
+            <path d="M95 20 Q150 58 205 20 Q150 44 95 20Z" fill="#2a2a2a"/>
+            <path d="M230 98 L230 248 L206 248 L214 104Z" fill="#000" opacity=".5"/>
+            <text x="150" y="132" text-anchor="middle" font-family="Anton,Impact,sans-serif" font-size="30" fill="#fff">DAILY</text>
+            <text x="150" y="166" text-anchor="middle" font-family="Anton,Impact,sans-serif" font-size="30" fill="#ff3b1f">MOVES</text>
+          </svg>
+        </div>
+        <div class="body">
+          <div class="row"><h3>Daily Moves Shirt</h3><span class="price">Price TBD</span></div>
+          <p>Light, breathable, built for real work. Court, field, track, weight room. Wash it, wear it again tomorrow.</p>
+          <div class="chips"><span>Black</span><span>White</span><span>S to XXL</span></div>
+          <a class="btn ink" href="shop.html#shirts">Shop shirts</a>
+        </div>
+      </article>
+      <article class="prod">
+        <div class="pic">
+          <span class="tag">The mental side</span>
+          <svg viewBox="0 0 300 260" aria-label="Daily Moves journal">
+            <rect x="78" y="16" width="160" height="228" rx="6" fill="#000" opacity=".25" transform="translate(8 6)"/>
+            <rect x="70" y="12" width="160" height="228" rx="6" fill="#0c0c0c"/>
+            <rect x="70" y="12" width="14" height="228" fill="#262626"/>
+            <rect x="200" y="12" width="9" height="228" fill="#ff3b1f"/>
+            <text x="146" y="104" text-anchor="middle" font-family="Anton,Impact,sans-serif" font-size="26" fill="#fff">DAILY</text>
+            <text x="146" y="134" text-anchor="middle" font-family="Anton,Impact,sans-serif" font-size="26" fill="#fff">MOVES</text>
+            <text x="146" y="164" text-anchor="middle" font-family="Inter,sans-serif" font-weight="700" font-size="11" fill="#bdbdbd">JOURNAL</text>
+          </svg>
+        </div>
+        <div class="body">
+          <div class="row"><h3>Daily Moves Journal</h3><span class="price">Price TBD</span></div>
+          <p>Talent gets you in the gym. Your mind keeps you there. Daily prompts to set goals, track the work and reset after bad days.</p>
+          <div class="chips"><span>Daily prompts</span><span>Goal tracking</span><span>Any sport</span></div>
+          <a class="btn ink" href="shop.html#journal">Get the journal</a>
+        </div>
+      </article>
+    </div>
+    <p class="ph" style="margin-top:14px">Product drawings, prices, colours and sizes are placeholders until real photos and details come in.</p>
+  </div>
+</section>
+
+<!-- 3. STORY -->
+<section id="story" class="band dark">
+  <div class="wrap story">
+    <div class="big58">5'8"<small>Too small. Too short. Heard it my whole life.</small></div>
+    <div>
+      <p class="kick">Why Daily Moves exists</p>
+      <h2>Nobody handed me anything. I out-worked it.</h2>
+      <p>I'm <strong>Darien McClain</strong>. Every coach, every scout, every tryout told me the same thing: you're too small. So I stopped arguing and started stacking days. Early sessions. Extra reps. Film when nobody was watching.</p>
+      <p>That got me paid to play overseas. Now I coach and train athletes in LA, and I see the same thing every day: <strong>the ones who win aren't always the most gifted. They're the ones who show up.</strong></p>
+      <p>Daily Moves is that mindset, built into gear, a journal and training you can use. One move a day. Every day. That's the whole thing.</p>
+      <div class="facts">
+        <div><b>Pro</b><span>Played overseas</span></div>
+        <div><b>LA</b><span>Coach and trainer</span></div>
+        <div><b>Daily</b><span>The only standard</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 4. FAMILY -->
+<section id="training" class="band">
+  <div class="wrap">
+    <div class="head">
+      <div><p class="kick">The Daily Moves family</p><h2>Pick your lane.</h2></div>
+      <p>Daily Moves is the lifestyle. Hoops is the basketball. Media is how you get seen.</p>
+    </div>
+    <div class="train" style="grid-template-columns:repeat(2,minmax(0,1fr))">
+      <div class="card"><span class="k" style="color:#ff7a1a">Daily Moves Hoops</span><h3>Everything basketball</h3><ul><li>The Daily Moves Hoops app, coming soon</li><li>Basketball shirts and the hoops journal</li><li>Train with Darien, in LA or on your own</li></ul><a class="btn solid" href="hoops.html" style="background:#ff7a1a;border-color:#ff7a1a">Go to Hoops</a></div>
+      <div class="card"><span class="k">Daily Moves Media</span><h3>Get your brand on camera</h3><ul><li>Video content for athletes and personal brands</li><li>Strategy, filming and editing</li><li>Built for your personal pages</li></ul><a class="btn solid" href="media.html">Go to Media</a></div>
+    </div>
+  </div>
+</section>
+
+<!-- 5. ATHLETES / COMMUNITY -->
+<section id="athletes" class="band redb">
+  <div class="wrap">
+    <div class="head">
+      <div><p class="kick" style="color:#0c0c0c">The Movers</p><h2>Athletes who train different.</h2></div>
+      <p style="color:#1a1a1a">Real athletes. Real work. Tag <b>@dailymovesHoops</b> in the gear and get on the wall.</p>
+    </div>
+    <div class="grid" id="wall"></div>
+    <a class="btn ink" href="movers.html" style="margin-top:20px">Meet The Movers</a>
+    <p class="ph" style="margin-top:14px;color:#2a2a2a">Photo spots are placeholders for real athlete and community shots.</p>
+  </div>
+</section>
+
+<!-- 6. EMAIL SIGNUP -->
+<section id="join" class="band">
+  <div class="wrap signup">
+    <h2>Get the daily move.</h2>
+    <div>
+      <p>Drops, restocks and first word on what is next across Daily Moves, Hoops and Media. No spam. Just work.</p>
+      <form id="sf" novalidate>
+        <label for="email" style="position:absolute;left:-9999px">Email</label>
+        <input id="email" name="email" type="email" placeholder="Your email" autocomplete="email" required>
+        <button class="btn solid" type="submit">I'm in</button>
+      </form>
+      <div id="ok" role="status"></div>
+      <p class="ph">Preview only: signups aren't connected to an email tool yet.</p>
+    </div>
+  </div>
+</section>
+
+<footer class="band dark"><div class="wrap"><div class="cols">
+<div><a class="logo" href="index.html">DAILY<b>MOVES</b></a><p style="color:#a9a9a9;margin-top:12px;font-size:15px">Train different. Live different.</p></div>
+<div><h4>Daily Moves</h4><ul><li><a href="shop.html">Shop</a></li><li><a href="shop.html#journal">Journal</a></li><li><a href="movers.html">The Movers</a></li><li><a href="index.html#story">Story</a></li></ul></div>
+<div><h4>Daily Moves Hoops</h4><ul><li><a href="hoops.html#app">The app</a></li><li><a href="hoops.html#gear">Basketball gear</a></li><li><a href="hoops.html#training">Training</a></li><li><a href="https://www.instagram.com/dailymovesHoops">@dailymovesHoops</a></li></ul></div>
+<div><h4>Daily Moves Media</h4><ul><li><a href="media.html#services">Services</a></li><li><a href="media.html#work">Past work</a></li><li><a href="media.html#book">Book a call</a></li></ul></div>
+</div><div class="base"><span>© 2026 Daily Moves</span><span>dailymoves.co</span></div></div></footer>
+
+<script>
+{
+  const tiles=[
+    {s:'Hoops',c:'#0c0c0c',p:'M40 210 q30 -60 70 -40 M110 80 a16 16 0 1 0 0.1 0'},
+    {s:'Track',c:'#262626',p:'M30 190 l60 -40 l40 30 M120 70 a16 16 0 1 0 0.1 0'},
+    {s:'Football',c:'#0c0c0c',p:'M50 200 l40 -50 l50 10 M100 80 a16 16 0 1 0 0.1 0'}
+  ];
+  const fig=t=>`<svg viewBox="0 0 200 250" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+    <rect width="200" height="250" fill="${t.c}"/>
+    <circle cx="140" cy="70" r="70" fill="#ff3b1f" opacity=".85"/>
+    <path d="M70 120 q30 -20 60 0 l-8 70 h-44z" fill="#fff"/>
+    <text x="100" y="160" text-anchor="middle" font-family="Anton,Impact,sans-serif" font-size="16" fill="#0c0c0c">DM</text>
+    <circle cx="100" cy="96" r="18" fill="#7a4730"/>
+    <path d="M78 190 l-14 52 M122 190 l14 52" stroke="#7a4730" stroke-width="14" stroke-linecap="round"/>
+  </svg><span>${t.s}</span>`;
+  document.getElementById('wall').innerHTML=
+    tiles.map(t=>`<div class="tile">${fig(t)}</div>`).join('')+
+    `<div class="tile cta"><b>You next.</b><p>Post your work in the gear. Tag @dailymovesHoops.</p></div>`;
+
+  const f=document.getElementById('sf'),ok=document.getElementById('ok'),em=document.getElementById('email');
+  f.addEventListener('submit',e=>{
+    e.preventDefault();
+    if(!em.checkValidity()||!em.value){ok.textContent='Drop a real email and try again.';em.focus();return}
+    ok.textContent='Preview: this is where '+'you’d be added to the list.';
+    f.reset();
+  });
+}
+</script>
+<script type="module">const h=self.claude?.hot,$=i=>document.getElementById(i),v=e=>/checkbox|radio/.test(e.type)?e.checked:e.value,was={},t={},L=new Promise(r=>addEventListener('DOMContentLoaded',r)).then(()=>document.querySelectorAll('input,textarea,select').forEach(e=>{if(/^[cr]|-o/.test(e.type)||!/[^a-z](file|select-m.*|pass(wd|words?|code|phrase|port)?|pwd|[a-z]*(secret|token)|(api|private)[\W_]*keys?|cc(n.*)?|(credit|debit)?card(n.*)?|cv[vc]|security[\W_]*(code|num.*)|ssn|iban|pin(code)?|t?otp|(account|routing)[\W_]*n(um(ber)?|o)|one-time)[^a-z]/i.test(['',e.type,e.id,e.name,e.autocomplete,e.ariaLabel,e.placeholder,e.labels?.[0]?.textContent,''].join().replace(/[A-Z]+/g,c=>' '+c)))was[e.id]=v(e)}));let n=0;for(const x of['keydown','pointerdown'])addEventListener(x,e=>e.isTrusted&&(n=0),true);addEventListener('input',e=>{t[e.target.id]=1;h?.snapshot(()=>({_:Object.keys(t).filter(i=>i in was&&$(i)).map(i=>[i,was[i],v($(i))]),n:n+1}))},true);h?.ready(async d=>{await L;if((n=d.n|0)<9)d._?.forEach(([i,a,b])=>{const e=$(i),c=e&&v(e);if(e&&was[i]===a&&c!==b)if(b===!!b)e.click();else if(e.value=b,e.value!==b)e.value=c;else for(const x of['input','change'])e.dispatchEvent(new Event(x,{bubbles:true}))})})</script>
+</body>
+</html>
