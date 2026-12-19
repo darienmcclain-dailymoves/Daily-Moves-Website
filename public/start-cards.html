@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=1440">
+<title>Daily Moves, choose where to go · Daily Moves</title>
+<link href="https://fonts.googleapis.com/css2?family=Anton&amp;family=Inter:wght@400;500;600&amp;family=Space+Mono:wght@400;700&amp;display=swap" rel="stylesheet">
+<style>
+body{margin:0}
+a{color:inherit;text-decoration:none}
+@keyframes pop{from{opacity:0;transform:translateY(40px) scale(.94)}to{opacity:1;transform:none}}
+@keyframes rise{from{opacity:0;transform:translateY(24px)}to{opacity:1;transform:none}}
+@keyframes blink{50%{opacity:.2}}
+.card{animation:pop .8s cubic-bezier(.2,.8,.2,1) backwards;transition:transform .4s ease,box-shadow .4s ease}
+.card:hover{transform:translateY(-10px);box-shadow:0 30px 60px rgba(0,0,0,.55)}
+.card:hover .arr{transform:translate(4px,-4px)}
+.arr{transition:transform .4s ease}
+.d1{animation-delay:.3s}.d2{animation-delay:.45s}.d3{animation-delay:.6s}.d4{animation-delay:.75s}.d0{animation:rise 1s cubic-bezier(.2,.7,.2,1) both}
+.rec{animation:blink 1.4s steps(1) infinite}
+@media (prefers-reduced-motion: reduce){.card,.d0,.rec{animation:none}.card,.arr{transition:none}}
+</style>
+<style>html,body{background:#0c0c0c}body>div{margin:0 auto}</style>
+</head>
+<body>
+<div style="width: 1440px; height: 900px; position: relative; overflow: hidden; background: #0c0c0c; color: #f2efe9; font-family: Inter, system-ui, sans-serif; box-sizing: border-box; padding: 56px 72px; display: flex; flex-direction: column">
+<div aria-hidden="true" style="position: absolute; inset: 0; background: radial-gradient(60% 55% at 78% 30%, rgba(255,90,31,.16), transparent 70%)"></div>
+<div aria-hidden="true" style="position: absolute; top: 28px; left: 28px; width: 34px; height: 34px; border-top: 1.5px solid #f2efe9; border-left: 1.5px solid #f2efe9; opacity: .5"></div>
+
+<div aria-hidden="true" style="position: absolute; bottom: 28px; left: 28px; width: 34px; height: 34px; border-bottom: 1.5px solid #f2efe9; border-left: 1.5px solid #f2efe9; opacity: .5"></div>
+<div aria-hidden="true" style="position: absolute; bottom: 28px; right: 28px; width: 34px; height: 34px; border-bottom: 1.5px solid #f2efe9; border-right: 1.5px solid #f2efe9; opacity: .5"></div>
+
+
+
+<div style="position: relative; flex: 1; display: flex; flex-direction: column; justify-content: center; gap: 40px">
+<div class="d0" style="display: flex; justify-content: space-between; align-items: flex-end">
+
+
+</div>
+<nav aria-label="Choose a Daily Moves section" style="display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 20px">
+<a href="/co" class="card d1" style="position: relative; border-radius: 22px; overflow: hidden; background: linear-gradient(160deg,#3a2a22,#141110); height: 460px; display: flex; flex-direction: column; justify-content: space-between; padding: 26px; box-sizing: border-box; border: 1px solid rgba(242,239,233,.14)">
+<div style="display: flex; justify-content: space-between; font-family: 'Space Mono', monospace; font-size: 13px; letter-spacing: .12em; text-transform: uppercase"><span>01</span><span style="opacity: .8">Lifestyle</span></div>
+<div style="position: absolute; left: 26px; right: 26px; top: 120px; text-align: center; font-family: 'Space Mono', monospace; font-size: 11px; letter-spacing: .14em; text-transform: uppercase; opacity: .5">[ video · athlete in the shirt ]</div>
+<div>
+<div style="font-family: Anton, Impact, sans-serif; font-size: 40px; line-height: 1; text-transform: uppercase">DailyMoves.co</div>
+<div style="display: flex; justify-content: space-between; align-items: flex-end; gap: 12px; margin-top: 12px"><span style="font-size: 15px; line-height: 1.45; color: #d8d3ca">Performance and mentality for every athlete.</span><span class="arr" style="flex: none; width: 48px; height: 48px; border-radius: 50%; background: #f2efe9; color: #0c0c0c; display: flex; align-items: center; justify-content: center; font-size: 20px">↗</span></div>
+</div>
+</a>
+<a href="/media" class="card d2" style="position: relative; border-radius: 22px; overflow: hidden; background: linear-gradient(160deg,#22283a,#101114); height: 460px; display: flex; flex-direction: column; justify-content: space-between; padding: 26px; box-sizing: border-box; border: 1px solid rgba(242,239,233,.14)">
+<div style="display: flex; justify-content: space-between; font-family: 'Space Mono', monospace; font-size: 13px; letter-spacing: .12em; text-transform: uppercase"><span>02</span><span style="opacity: .8">Service</span></div>
+<div style="position: absolute; left: 26px; right: 26px; top: 120px; text-align: center; font-family: 'Space Mono', monospace; font-size: 11px; letter-spacing: .14em; text-transform: uppercase; opacity: .5">[ video · behind the camera ]</div>
+<div>
+<div style="font-family: Anton, Impact, sans-serif; font-size: 40px; line-height: 1; text-transform: uppercase">Daily Moves Media</div>
+<div style="display: flex; justify-content: space-between; align-items: flex-end; gap: 12px; margin-top: 12px"><span style="font-size: 15px; line-height: 1.45; color: #d8d3ca">Content, filming and editing for athletes and brands.</span><span class="arr" style="flex: none; width: 48px; height: 48px; border-radius: 50%; background: #f2efe9; color: #0c0c0c; display: flex; align-items: center; justify-content: center; font-size: 20px">↗</span></div>
+</div>
+</a>
+<a href="/hoops" class="card d3" style="position: relative; border-radius: 22px; overflow: hidden; background: linear-gradient(160deg,#3a2414,#141010); height: 460px; display: flex; flex-direction: column; justify-content: space-between; padding: 26px; box-sizing: border-box; border: 1px solid rgba(242,239,233,.14)">
+<div style="display: flex; justify-content: space-between; font-family: 'Space Mono', monospace; font-size: 13px; letter-spacing: .12em; text-transform: uppercase"><span>03</span><span style="opacity: .8">Basketball</span></div>
+<div style="position: absolute; left: 26px; right: 26px; top: 120px; text-align: center; font-family: 'Space Mono', monospace; font-size: 11px; letter-spacing: .14em; text-transform: uppercase; opacity: .5">[ video · workout clip ]</div>
+<div>
+<div style="font-family: Anton, Impact, sans-serif; font-size: 40px; line-height: 1; text-transform: uppercase">Daily Moves Hoops</div>
+<div style="display: flex; justify-content: space-between; align-items: flex-end; gap: 12px; margin-top: 12px"><span style="font-size: 15px; line-height: 1.45; color: #d8d3ca">The hooper's home base: app, gear, training.</span><span class="arr" style="flex: none; width: 48px; height: 48px; border-radius: 50%; background: #f2efe9; color: #0c0c0c; display: flex; align-items: center; justify-content: center; font-size: 20px">↗</span></div>
+</div>
+</a>
+<a href="/portal" class="card d4" style="position: relative; border-radius: 22px; overflow: hidden; background: #161616; height: 460px; display: flex; flex-direction: column; justify-content: space-between; padding: 26px; box-sizing: border-box; border: 1px solid rgba(242,239,233,.14)">
+<div style="display: flex; justify-content: space-between; font-family: 'Space Mono', monospace; font-size: 13px; letter-spacing: .12em; text-transform: uppercase"><span>04</span><span style="opacity: .8">Members</span></div>
+<div style="position: absolute; left: 26px; right: 26px; top: 120px; text-align: center; font-family: 'Space Mono', monospace; font-size: 11px; letter-spacing: .14em; text-transform: uppercase; opacity: .5">[ icon · lock ]</div>
+<div>
+<div style="font-family: Anton, Impact, sans-serif; font-size: 40px; line-height: 1; text-transform: uppercase">Portal Login</div>
+<div style="display: flex; justify-content: space-between; align-items: flex-end; gap: 12px; margin-top: 12px"><span style="font-size: 15px; line-height: 1.45; color: #d8d3ca">The whole Daily Moves community. One login.</span><span class="arr" style="flex: none; width: 48px; height: 48px; border-radius: 50%; background: #f2efe9; color: #0c0c0c; display: flex; align-items: center; justify-content: center; font-size: 20px">↗</span></div>
+</div>
+</a>
+</nav>
+</div>
+
+<footer style="position: relative; display: flex; justify-content: space-between; font-family: 'Space Mono', monospace; font-size: 12px; letter-spacing: .12em; text-transform: uppercase; color: #b9b4ab">
+<span>@dailymovesHoops</span>
+<span>Everything changes when you do</span>
+<span>© 2026</span>
+</footer>
+</div>
+</body>
+</html>
