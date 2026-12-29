@@ -4,7 +4,8 @@ import { saveSignup, SignupList } from "@/lib/signups";
 export function SignupForm({ list, button }: { list: SignupList; button: string }) {
   const id = useId();
   const input = useRef<HTMLInputElement>(null);
-  const [note, setNote] = useState("");
+  const trap = useRef<HTMLInputElement>(null);
+  const [note, setNote] = useState("By signing up you agree to get emails from Daily Moves. Unsubscribe anytime.");
   const [busy, setBusy] = useState(false);
 
   const submit = async (e: FormEvent) => {
@@ -18,7 +19,7 @@ export function SignupForm({ list, button }: { list: SignupList; button: string 
     }
     setBusy(true);
     try {
-      const saved = await saveSignup(field.value, list);
+      const saved = await saveSignup(field.value, list, trap.current?.value ?? "");
       setNote(saved ? "You're in. Talk soon." : "Preview only: this email was not saved. Signups get connected before launch.");
       if (saved) field.value = "";
     } catch {
@@ -32,6 +33,7 @@ export function SignupForm({ list, button }: { list: SignupList; button: string 
     <form className="signup" onSubmit={submit} noValidate>
       <label className="sr-only" htmlFor={id}>Email</label>
       <input id={id} ref={input} type="email" placeholder="Your email" autoComplete="email" />
+      <input ref={trap} name="website" className="sr-only" tabIndex={-1} autoComplete="off" aria-hidden="true" />
       <button className="pill" type="submit" disabled={busy}>{button}</button>
       <p role="status">{note}</p>
     </form>

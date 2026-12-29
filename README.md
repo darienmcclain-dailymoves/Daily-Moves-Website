@@ -20,7 +20,7 @@ The public look lives in `src/site.css`. The portal keeps its own dark look in `
 
 ## Before launch
 
-- Email forms save nothing yet. Connect an email tool in `src/lib/signups.ts`; every form uses it.
+- Email forms need Shopify connected before they save. Set `SHOPIFY_SHOP`, `SHOPIFY_CLIENT_ID` and `SHOPIFY_CLIENT_SECRET` in Vercel (see `api/signup.ts`). Signups become customers tagged `signup-movers`, `signup-journal`, `signup-newsletter` or `signup-drops`.
 - Paste the Movers and journal checkout links into `LINKS` in `src/pages/LinksPage.tsx`.
 - Swap the drawn journal in `src/components/site/JournalCover.tsx` for the real cover.
 
