@@ -12,7 +12,7 @@ export default function MovesDetailPage() {
         description="Moves - One of the five pillars of Daily Moves. Master fundamental movements and improve your athletic performance."
       />
 
-      <div className="min-h-screen pt-28 lg:pt-32">
+      <div className="min-h-screen pt-6">
         {/* Pillar Navigation - Full Width */}
         <div className="max-w-7xl mx-auto px-6 lg:px-12 mb-8">
           <PillarNav activePillar="Moves" />
@@ -26,7 +26,7 @@ export default function MovesDetailPage() {
               controls
               playsInline
             >
-              <source src="/videos/movers-video.mp4" type="video/mp4" />
+              <source src="/videos/hero-video.mp4" type="video/mp4" />
               Your browser does not support the video tag.
             </video>
           </div>

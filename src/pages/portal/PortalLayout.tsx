@@ -1,4 +1,4 @@
-import { useState, useEffect } from "react";
+import { Suspense, useState, useEffect } from "react";
 import { Outlet, useLocation, Link, useNavigate } from "react-router-dom";
 import { ProtectedRoute } from "@/components/portal/ProtectedRoute";
 import { PortalNav } from "@/components/portal/PortalNav";
@@ -234,7 +234,7 @@ export default function PortalLayout() {
         {/* Main content area - add top padding for mobile header + sliding nav */}
         <main className={`flex-1 ${isMobile ? "pb-20 pt-28" : "ml-64"}`}>
           <div className="p-4 md:p-6 lg:p-8">
-            <Outlet />
+            <Suspense fallback={null}><Outlet /></Suspense>
           </div>
         </main>
         

@@ -35,9 +35,9 @@ export function ProductGrid() {
   if (!products || products.length === 0) {
     return (
       <div className="text-center py-12">
-        <p className="text-muted-foreground text-lg">No products found</p>
+        <p className="text-muted-foreground text-lg">New gear is on the way</p>
         <p className="text-muted-foreground text-sm mt-2">
-          Add products by telling the chat what you want to sell.
+          Check back soon.
         </p>
       </div>
     );

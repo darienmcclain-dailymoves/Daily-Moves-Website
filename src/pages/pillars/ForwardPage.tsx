@@ -12,7 +12,7 @@ export default function ForwardPage() {
         description="Forward - One of the five pillars of Daily Moves. Keep pushing forward and never look back."
       />
 
-      <div className="min-h-screen pt-28 lg:pt-32">
+      <div className="min-h-screen pt-6">
         {/* Pillar Navigation - Full Width */}
         <div className="max-w-7xl mx-auto px-6 lg:px-12 mb-8">
           <PillarNav activePillar="Forward" />

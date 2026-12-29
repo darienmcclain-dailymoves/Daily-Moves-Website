@@ -1,54 +1,55 @@
+import { lazy, Suspense } from "react";
 import { Toaster } from "@/components/ui/toaster";
 import { Toaster as Sonner } from "@/components/ui/sonner";
 import { TooltipProvider } from "@/components/ui/tooltip";
 import { QueryClient, QueryClientProvider } from "@tanstack/react-query";
-import { BrowserRouter, Routes, Route } from "react-router-dom";
+import { BrowserRouter, Navigate, Routes, Route } from "react-router-dom";
 import { HelmetProvider } from 'react-helmet-async';
 import { ScrollToTop } from "@/components/ScrollToTop";
+import { SiteTheme } from "@/components/site/SiteTheme";
 import { AuthProvider } from "@/contexts/AuthContext";
 import { RoleRoute } from "@/components/portal/RoleRoute";
 import HomePage from "./pages/HomePage";
-import ShopPage from "./pages/ShopPage";
-import ProductDetailPage from "./pages/ProductDetailPage";
-import AthletesPage from "./pages/AthletesPage";
-import MovesPage from "./pages/MovesPage";
-import DailyPage from "./pages/pillars/DailyPage";
-import MovesDetailPage from "./pages/pillars/MovesDetailPage";
-import ForwardPage from "./pages/pillars/ForwardPage";
-import InfinityPage from "./pages/pillars/InfinityPage";
-import TimePage from "./pages/pillars/TimePage";
-import AccountPage from "./pages/AccountPage";
-import PlayerPortalPage from "./pages/player-portal/PlayerPortalPage";
+import LinksPage from "./pages/LinksPage";
 
-// Portal pages
-import LoginPage from "./pages/portal/LoginPage";
-import SignupPage from "./pages/portal/SignupPage";
-import SetPasswordPage from "./pages/portal/SetPasswordPage";
-import OnboardingPage from "./pages/portal/OnboardingPage";
-import InstallTutorialPage from "./pages/portal/InstallTutorialPage";
-import PortalLayout from "./pages/portal/PortalLayout";
-import DashboardPage from "./pages/portal/DashboardPage";
-import ProfilePage from "./pages/portal/ProfilePage";
-import ResourcesPage from "./pages/portal/ResourcesPage";
-import TargetsPage from "./pages/portal/TargetsPage";
-import YearlyTargetsPage from "./pages/portal/YearlyTargetsPage";
-import DailyTargetsPage from "./pages/portal/DailyTargetsPage";
-import WeeklyTargetsPage from "./pages/portal/WeeklyTargetsPage";
-import InitiativeTargetsPage from "./pages/portal/InitiativeTargetsPage";
-import ProgressPage from "./pages/portal/ProgressPage";
-import MessagesPage from "./pages/portal/MessagesPage";
-import CalendarPage from "./pages/portal/CalendarPage";
-import VideosPage from "./pages/portal/VideosPage";
-import UsersPage from "./pages/portal/UsersPage";
-import UserDetailPage from "./pages/portal/UserDetailPage";
-import CommunityPage from "./pages/portal/CommunityPage";
-import MemberProfilePage from "./pages/portal/MemberProfilePage";
-import UpgradePage from "./pages/portal/UpgradePage";
-import ScoutingReportPage from "./pages/portal/ScoutingReportPage";
-import AdminSettingsPage from "./pages/portal/AdminSettingsPage";
-
-import PrivacyPolicyPage from "./pages/PrivacyPolicyPage";
-import NotFound from "./pages/NotFound";
+// Loaded only when someone opens them, so the home and link pages stay light on a phone.
+const ShopPage = lazy(() => import("./pages/ShopPage"));
+const ProductDetailPage = lazy(() => import("./pages/ProductDetailPage"));
+const MoversPage = lazy(() => import("./pages/MoversPage"));
+const DailyPage = lazy(() => import("./pages/pillars/DailyPage"));
+const MovesDetailPage = lazy(() => import("./pages/pillars/MovesDetailPage"));
+const ForwardPage = lazy(() => import("./pages/pillars/ForwardPage"));
+const InfinityPage = lazy(() => import("./pages/pillars/InfinityPage"));
+const TimePage = lazy(() => import("./pages/pillars/TimePage"));
+const AccountPage = lazy(() => import("./pages/AccountPage"));
+const PlayerPortalPage = lazy(() => import("./pages/player-portal/PlayerPortalPage"));
+const LoginPage = lazy(() => import("./pages/portal/LoginPage"));
+const SignupPage = lazy(() => import("./pages/portal/SignupPage"));
+const SetPasswordPage = lazy(() => import("./pages/portal/SetPasswordPage"));
+const OnboardingPage = lazy(() => import("./pages/portal/OnboardingPage"));
+const InstallTutorialPage = lazy(() => import("./pages/portal/InstallTutorialPage"));
+const PortalLayout = lazy(() => import("./pages/portal/PortalLayout"));
+const DashboardPage = lazy(() => import("./pages/portal/DashboardPage"));
+const ProfilePage = lazy(() => import("./pages/portal/ProfilePage"));
+const ResourcesPage = lazy(() => import("./pages/portal/ResourcesPage"));
+const TargetsPage = lazy(() => import("./pages/portal/TargetsPage"));
+const YearlyTargetsPage = lazy(() => import("./pages/portal/YearlyTargetsPage"));
+const DailyTargetsPage = lazy(() => import("./pages/portal/DailyTargetsPage"));
+const WeeklyTargetsPage = lazy(() => import("./pages/portal/WeeklyTargetsPage"));
+const InitiativeTargetsPage = lazy(() => import("./pages/portal/InitiativeTargetsPage"));
+const ProgressPage = lazy(() => import("./pages/portal/ProgressPage"));
+const MessagesPage = lazy(() => import("./pages/portal/MessagesPage"));
+const CalendarPage = lazy(() => import("./pages/portal/CalendarPage"));
+const VideosPage = lazy(() => import("./pages/portal/VideosPage"));
+const UsersPage = lazy(() => import("./pages/portal/UsersPage"));
+const UserDetailPage = lazy(() => import("./pages/portal/UserDetailPage"));
+const CommunityPage = lazy(() => import("./pages/portal/CommunityPage"));
+const MemberProfilePage = lazy(() => import("./pages/portal/MemberProfilePage"));
+const UpgradePage = lazy(() => import("./pages/portal/UpgradePage"));
+const ScoutingReportPage = lazy(() => import("./pages/portal/ScoutingReportPage"));
+const AdminSettingsPage = lazy(() => import("./pages/portal/AdminSettingsPage"));
+const PrivacyPolicyPage = lazy(() => import("./pages/PrivacyPolicyPage"));
+const NotFound = lazy(() => import("./pages/NotFound"));
 
 const queryClient = new QueryClient();
 
@@ -60,13 +61,18 @@ const App = () => (
           <Toaster />
           <Sonner />
           <BrowserRouter>
+            <SiteTheme />
             <ScrollToTop />
+            <Suspense fallback={<div className="min-h-screen bg-background" />}>
             <Routes>
               <Route path="/" element={<HomePage />} />
               <Route path="/shop" element={<ShopPage />} />
               <Route path="/product/:handle" element={<ProductDetailPage />} />
-              <Route path="/athletes" element={<AthletesPage />} />
-              <Route path="/moves" element={<MovesPage />} />
+              <Route path="/links" element={<LinksPage />} />
+              <Route path="/movers" element={<MoversPage />} />
+              {/* Old addresses */}
+              <Route path="/athletes" element={<Navigate to="/movers" replace />} />
+              <Route path="/moves" element={<Navigate to="/#mindset" replace />} />
               <Route path="/pillars/daily" element={<DailyPage />} />
               <Route path="/pillars/moves" element={<MovesDetailPage />} />
               <Route path="/pillars/forward" element={<ForwardPage />} />
@@ -137,6 +143,7 @@ const App = () => (
               {/* ADD ALL CUSTOM ROUTES ABOVE THE CATCH-ALL "*" ROUTE */}
               <Route path="*" element={<NotFound />} />
             </Routes>
+            </Suspense>
           </BrowserRouter>
         </AuthProvider>
       </TooltipProvider>

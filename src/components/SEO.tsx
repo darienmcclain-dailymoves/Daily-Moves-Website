@@ -10,17 +10,17 @@ interface SEOProps {
 
 const defaults = {
   siteName: 'Daily Moves',
-  title: 'Daily Moves | Train Different',
-  description: 'Performance gear designed for athletes who move daily. Shop premium athletic wear and training essentials.',
+  title: 'Daily Moves | Small moves create big change',
+  description: 'A community, a journal and gear for anyone building a stronger mentality.',
   image: '/favicon.png',
-  url: 'https://dailymoves.com',
+  url: 'https://dailymoves.co',
 };
 
 export function SEO({
   title,
   description = defaults.description,
   image = defaults.image,
-  url = defaults.url,
+  url = defaults.url + window.location.pathname,
   type = 'website',
 }: SEOProps) {
   const fullTitle = title ? `${title} | ${defaults.siteName}` : defaults.title;

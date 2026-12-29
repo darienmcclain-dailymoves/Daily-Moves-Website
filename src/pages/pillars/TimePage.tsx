@@ -12,7 +12,7 @@ export default function TimePage() {
         description="Time - One of the five pillars of Daily Moves. Master your time and maximize every moment."
       />
 
-      <div className="min-h-screen pt-28 lg:pt-32">
+      <div className="min-h-screen pt-6">
         {/* Pillar Navigation - Full Width */}
         <div className="max-w-7xl mx-auto px-6 lg:px-12 mb-8">
           <PillarNav activePillar="Time" />
