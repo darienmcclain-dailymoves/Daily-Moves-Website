@@ -16,11 +16,7 @@ import LinksPage from "./pages/LinksPage";
 const ShopPage = lazy(() => import("./pages/ShopPage"));
 const ProductDetailPage = lazy(() => import("./pages/ProductDetailPage"));
 const MoversPage = lazy(() => import("./pages/MoversPage"));
-const DailyPage = lazy(() => import("./pages/pillars/DailyPage"));
-const MovesDetailPage = lazy(() => import("./pages/pillars/MovesDetailPage"));
-const ForwardPage = lazy(() => import("./pages/pillars/ForwardPage"));
-const InfinityPage = lazy(() => import("./pages/pillars/InfinityPage"));
-const TimePage = lazy(() => import("./pages/pillars/TimePage"));
+const PillarPage = lazy(() => import("./pages/PillarPage"));
 const AccountPage = lazy(() => import("./pages/AccountPage"));
 const PlayerPortalPage = lazy(() => import("./pages/player-portal/PlayerPortalPage"));
 const LoginPage = lazy(() => import("./pages/portal/LoginPage"));
@@ -73,11 +69,7 @@ const App = () => (
               {/* Old addresses */}
               <Route path="/athletes" element={<Navigate to="/movers" replace />} />
               <Route path="/moves" element={<Navigate to="/#mindset" replace />} />
-              <Route path="/pillars/daily" element={<DailyPage />} />
-              <Route path="/pillars/moves" element={<MovesDetailPage />} />
-              <Route path="/pillars/forward" element={<ForwardPage />} />
-              <Route path="/pillars/infinity" element={<InfinityPage />} />
-              <Route path="/pillars/time" element={<TimePage />} />
+              <Route path="/pillars/:pillar" element={<PillarPage />} />
               <Route path="/account" element={<AccountPage />} />
               <Route path="/player-portal/*" element={<PlayerPortalPage />} />
               

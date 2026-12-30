@@ -52,7 +52,7 @@
 
 /* Home and Movers */
 .site .hero { position: relative; overflow: hidden; border-radius: 36px; min-height: min(680px, 100svh - 130px); display: flex; align-items: flex-end; color: #fff; background: #26313b; }
-.site .hero > :is(img, video) { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: var(--focus, 50%) 50%; }
+.site .hero > img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: var(--focus, 50%) 50%; }
 .site .hero.focus-left { --focus: 22%; }
 .site .hero::after { content: ""; position: absolute; inset: 0; background: linear-gradient(#0000 25%, #000000b8); }
 .site .hero > div { position: relative; z-index: 1; padding: clamp(24px, 4.5vw, 56px); max-width: 780px; }
@@ -93,8 +93,44 @@
   .site .pillars a > span { padding: 18px 8px 12px; }
 }
 
+.site .buckets { display: grid; gap: 16px; }
+.site .buckets li { position: relative; overflow: hidden; min-height: 320px; display: flex; align-items: flex-end; border-radius: 36px; background: var(--ink); color: #fff; }
+.site .buckets img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
+.site .buckets li::after { content: ""; position: absolute; inset: 0; background: linear-gradient(#0000 35%, #000000cc); }
+.site .buckets div { position: relative; z-index: 1; padding: 26px; }
+.site .buckets h3 { font-size: 30px; }
+.site .buckets p { margin-top: 6px; font-size: 17px; }
+@media (min-width: 900px) { .site .buckets { grid-template-columns: repeat(3, 1fr); } .site .buckets li { min-height: 460px; } }
+
+.site .pillar { display: grid; gap: 28px; align-items: center; }
+.site .pillar > img { width: 100%; aspect-ratio: 1; object-fit: cover; border-radius: 36px; }
+.site .pillar h1 { font-size: clamp(42px, 7vw, 84px); font-weight: 800; letter-spacing: -.045em; }
+.site .pillar p { margin-top: 16px; font-size: clamp(18px, 1.9vw, 22px); line-height: 1.5; color: var(--soft); }
+.site .pillar nav { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 28px; }
+.site .pillar nav a { padding: 11px 18px; border-radius: 99px; background: #fff; font-weight: 600; }
+.site .pillar nav a[aria-current] { background: var(--ink); color: #fff; }
+@media (min-width: 900px) { .site .pillar { grid-template-columns: 1fr 1.2fr; gap: 64px; } }
+
 .site .products { display: grid; grid-template-columns: repeat(2, 1fr); gap: 16px; }
-@media (min-width: 900px) { .site .products { grid-template-columns: repeat(4, 1fr); } }
+@media (min-width: 900px) { .site .buckets { display: grid; gap: 16px; }
+.site .buckets li { position: relative; overflow: hidden; min-height: 320px; display: flex; align-items: flex-end; border-radius: 36px; background: var(--ink); color: #fff; }
+.site .buckets img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
+.site .buckets li::after { content: ""; position: absolute; inset: 0; background: linear-gradient(#0000 35%, #000000cc); }
+.site .buckets div { position: relative; z-index: 1; padding: 26px; }
+.site .buckets h3 { font-size: 30px; }
+.site .buckets p { margin-top: 6px; font-size: 17px; }
+@media (min-width: 900px) { .site .buckets { grid-template-columns: repeat(3, 1fr); } .site .buckets li { min-height: 460px; } }
+
+.site .pillar { display: grid; gap: 28px; align-items: center; }
+.site .pillar > img { width: 100%; aspect-ratio: 1; object-fit: cover; border-radius: 36px; }
+.site .pillar h1 { font-size: clamp(42px, 7vw, 84px); font-weight: 800; letter-spacing: -.045em; }
+.site .pillar p { margin-top: 16px; font-size: clamp(18px, 1.9vw, 22px); line-height: 1.5; color: var(--soft); }
+.site .pillar nav { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 28px; }
+.site .pillar nav a { padding: 11px 18px; border-radius: 99px; background: #fff; font-weight: 600; }
+.site .pillar nav a[aria-current] { background: var(--ink); color: #fff; }
+@media (min-width: 900px) { .site .pillar { grid-template-columns: 1fr 1.2fr; gap: 64px; } }
+
+.site .products { grid-template-columns: repeat(4, 1fr); } }
 
 .site .belief { display: grid; gap: 32px; align-items: center; }
 .site .belief img { width: 100%; aspect-ratio: 4/3; object-fit: cover; border-radius: 36px; }
@@ -113,6 +149,7 @@
 .site .signup { display: grid; gap: 10px; }
 .site .signup input { min-width: 0; height: 52px; padding: 0 20px; border-radius: 99px; background: #ececf0; font-size: 16px; }
 .site .signup p { min-height: 20px; margin: 2px 0 0; font-size: 14px; }
+.site .signup a { text-decoration: underline; }
 .site .waitlist { margin: auto; width: min(440px, 100% - 24px); padding: 28px 22px; border-radius: 32px; background: #fff; color: var(--ink); box-shadow: 0 30px 80px #0006; }
 .site .waitlist::backdrop { background: #0009; }
 .site .waitlist h2 { font-size: 30px; padding-right: 48px; }

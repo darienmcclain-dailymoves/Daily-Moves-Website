@@ -85,7 +85,7 @@ export default function ProductDetailPage() {
     <AppLayout>
       <SEO 
         title={product.title}
-        description={product.description || `Shop ${product.title} at Daily Moves. Premium athletic gear for athletes who move daily.`}
+        description={product.description || `Shop ${product.title} at Daily Moves. Gear for anyone who moves daily.`}
         image={productImage}
         type="product"
       />

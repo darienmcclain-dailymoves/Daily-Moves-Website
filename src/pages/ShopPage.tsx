@@ -1,16 +1,12 @@
-import { useEffect, useRef, useState } from "react";
+import { useState } from "react";
 import { AppLayout } from "@/components/layout/AppLayout";
 import { ProductGrid } from "@/components/shop/ProductGrid";
 import { SEO } from "@/components/SEO";
+import tee from "@/assets/site/tee.jpg";
 import { WaitlistDialog, Waitlist } from "@/components/site/WaitlistDialog";
 
 export default function ShopPage() {
   const [waitlist, setWaitlist] = useState<Waitlist | null>(null);
-  const video = useRef<HTMLVideoElement>(null);
-
-  useEffect(() => {
-    if (video.current) video.current.currentTime = 3;
-  }, []);
 
   return (
     <AppLayout>
@@ -18,7 +14,7 @@ export default function ShopPage() {
 
       <section className="wrap">
         <div className="hero">
-          <video ref={video} src="/videos/shop-video.mp4" autoPlay muted loop playsInline />
+          <img src={tee} alt="Black Daily Moves tee, close up" />
           <div>
             <h1>Wear the mentality.</h1>
             <p>Free shipping on U.S. orders of $150 or more.</p>

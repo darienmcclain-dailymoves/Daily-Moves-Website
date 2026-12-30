@@ -10,6 +10,15 @@ import { fetchProducts } from "@/lib/shopify";
 import { pillars } from "@/data/pillars";
 import beachSprint from "@/assets/site/beach-sprint.jpg";
 import beachGroup from "@/assets/site/beach-group.jpg";
+import mentality from "@/assets/site/bucket-mentality.jpg";
+import lifestyle from "@/assets/site/bucket-lifestyle.jpg";
+import fitness from "@/assets/site/bucket-fitness.jpg";
+
+const buckets = [
+  { name: "Mentality", text: "Discipline, focus and the habits behind them.", image: mentality, alt: "Someone in a hoodie working at a table by a wide window" },
+  { name: "Lifestyle", text: "Sports, basketball included, and everything around them.", image: lifestyle, alt: "A basketball dropping through a hoop" },
+  { name: "Fitness", text: "Move your body. Start where you are.", image: fitness, alt: "Darien McClain sprinting on the beach" },
+];
 
 export default function HomePage() {
   const [waitlist, setWaitlist] = useState<Waitlist | null>(null);
@@ -41,6 +50,18 @@ export default function HomePage() {
         <p>Daily Moves is for people building something, overcoming something, or figuring out who they are. You don’t have to be an athlete. You just have to keep showing up for the person you’re becoming.</p>
       </section>
 
+      <section className="wrap" id="what-we-do">
+        <div className="section-head"><h2>Move in every part of life.</h2></div>
+        <ul className="buckets">
+          {buckets.map((b) => (
+            <li key={b.name}>
+              <img src={b.image} alt={b.alt} loading="lazy" />
+              <div><h3>{b.name}</h3><p>{b.text}</p></div>
+            </li>
+          ))}
+        </ul>
+      </section>
+
       <section className="wrap split">
         <article className="panel movers">
           <img src={beachGroup} alt="Four people talking in a circle on the beach" loading="lazy" />
@@ -65,7 +86,7 @@ export default function HomePage() {
         <ul className="pillars">
           {pillars.map((p) => (
             <li key={p.name}>
-              <Link to={p.path}>
+              <Link to={`/pillars/${p.slug}`}>
                 <img src={p.image} alt="" loading="lazy" />
                 <span><h3>{p.name}</h3><p>{p.line}</p></span>
               </Link>

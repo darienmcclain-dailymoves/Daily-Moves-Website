@@ -14,6 +14,7 @@ The code for dailymoves.co: React, TypeScript, Vite and Tailwind.
 | `/links` (link in bio) | `src/pages/LinksPage.tsx` |
 | `/movers` | `src/pages/MoversPage.tsx` |
 | `/shop`, `/product/...` | `src/pages/ShopPage.tsx`, `ProductDetailPage.tsx` |
+| `/pillars/...` | `src/pages/PillarPage.tsx`, words in `src/data/pillars.ts` |
 | `/portal` | `src/pages/portal/` |
 
 The public look lives in `src/site.css`. The portal keeps its own dark look in `src/index.css`.
