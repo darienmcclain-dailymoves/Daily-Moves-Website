@@ -99,21 +99,34 @@ h1{font-size:clamp(46px,8.4vw,112px);line-height:.92}
 .end .lead{color:#c3d0d6}
 footer{background:var(--ink);color:#c3d0d6;font-size:15px;padding-block:24px;border-top:1px solid #26363d}
 footer .in{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px 24px}
+.drop{padding-block:0}
+.drop summary{list-style:none;cursor:pointer;display:grid;grid-template-columns:minmax(0,1fr) auto 52px;gap:8px 24px;align-items:center;padding-block:clamp(26px,3.2vw,44px)}
+.drop summary::-webkit-details-marker{display:none}
+.drop .peek{font-weight:600;text-align:right}
+.drop .chev{width:52px;height:52px;border-radius:50%;background:var(--ink);display:grid;place-items:center;transition:transform .3s,background .2s}
+.drop .chev:after{content:"";width:11px;height:11px;border:solid #fff;border-width:0 3px 3px 0;transform:translateY(-3px) rotate(45deg)}
+.drop summary:hover .chev{background:#fff}.drop summary:hover .chev:after{border-color:var(--ink)}
+.life.drop summary:hover .chev{background:var(--red)}.life.drop summary:hover .chev:after{border-color:#fff}
+.drop details[open] .chev{transform:rotate(180deg)}
+.drop details[open]>summary{padding-bottom:8px}.drop details[open]{padding-bottom:clamp(36px,5vw,72px)}
+@media(max-width:760px){.drop summary{grid-template-columns:minmax(0,1fr) 46px}.drop .peek{grid-column:1;grid-row:2;text-align:left;font-size:15px}.drop .chev{grid-column:2;grid-row:1/3;width:46px;height:46px}.drop details[open] .peek{display:none}}
+@supports (interpolate-size:allow-keywords){.drop details{interpolate-size:allow-keywords}.drop details::details-content{height:0;overflow:clip;transition:height .35s ease,content-visibility .35s allow-discrete}.drop details[open]::details-content{height:auto}}
+@media(prefers-reduced-motion:reduce){.drop details::details-content{transition:none}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
 </style></head><body>
-<nav aria-label="Main"><div><a class="me" href="#top">Darien McClain</a><a href="#about">About me</a><a href="#basketball">Basketball</a><a href="#career">Career</a><a href="#lifestyle">Lifestyle</a><a class="btn" href="#contact">Work with me</a></div></nav>
+<nav aria-label="Main"><div><a class="me" href="#top">Darien McClain</a><a href="#audience">Audience</a><a href="#about">About me</a><a href="#basketball">Basketball</a><a href="#career">Career</a><a href="#content">Content</a><a class="btn" href="#contact">Work with me</a></div></nav>
 
 <main id="top">
 <section class="hero"><img src="img/run.jpg" alt="Darien McClain running on the beach between two training partners">
 <div class="in"><h1>Darien<br>McClain</h1><div><p>Former pro hooper. Now I produce, create and coach in Los Angeles. If your brand lives where athletes live, let’s work.</p><div class="act"><a class="btn w" href="#contact">Work with me</a><a class="btn" href="#basketball">Watch the film</a></div></div></div></section>
 
-<section class="aud" id="audience"><div class="in"><h2>Audience</h2>
+<section class="aud drop" id="audience"><div class="in"><details><summary><h2>Audience</h2><span class="peek">16.5K Instagram followers</span><span class="chev" aria-hidden="true"></span></summary>
 <div class="top"><div><span class="n">16.5K</span><p>Combined Instagram followers</p></div>
 <div class="tabs" role="tablist" aria-label="Instagram accounts"><button type="button" role="tab" id="t0" aria-controls="p0" aria-selected="true"><span class="n">6,984</span>@dailymoveshoops</button><button type="button" role="tab" id="t1" aria-controls="p1" aria-selected="false" tabindex=-1><span class="n">5,746</span>@darienmcclain1</button><button type="button" role="tab" id="t2" aria-controls="p2" aria-selected="false" tabindex=-1><span class="n">3,730</span>@dailymovesmedia</button></div></div>
 <div class="pan" role="tabpanel" id="p0" aria-labelledby="t0"><h3>Inside <a href="https://www.instagram.com/dailymoveshoops/" target="_blank" rel="noopener">@dailymoveshoops</a></h3><ul class="det"><li><span class="n">320K</span><p>Views in the last 30 days</p></li><li><span class="n">59%</span><p>Ages 25 to 44</p></li><li><span class="n">93%</span><p>Men</p></li><li><span class="n">55%</span><p>In the United States</p></li></ul><p class="cities"><b>Top cities:</b> New York, San Diego, Los Angeles</p></div>
 <div class="pan" role="tabpanel" id="p1" aria-labelledby="t1" hidden><h3>Inside <a href="https://www.instagram.com/darienmcclain1/" target="_blank" rel="noopener">@darienmcclain1</a></h3><ul class="det"><li><span class="n">169K</span><p>Views in the last 30 days</p></li><li><span class="n">64%</span><p>Ages 25 to 44</p></li><li><span class="n">84%</span><p>Men</p></li><li><span class="n">62%</span><p>In the United States</p></li></ul><p class="cities"><b>Top countries:</b> United States, Mexico, Philippines, Canada</p></div>
 <div class="pan" role="tabpanel" id="p2" aria-labelledby="t2" hidden><h3>Inside <a href="https://www.instagram.com/dailymovesmedia/" target="_blank" rel="noopener">@dailymovesmedia</a></h3><ul class="det"><li><span class="n">70K</span><p>Views in the last 30 days</p></li><li><span class="n">54%</span><p>Ages 25 to 44</p></li><li><span class="n">93%</span><p>Men</p></li><li><span class="n">48%</span><p>In the United States</p></li></ul><p class="cities"><b>Top cities:</b> New York, San Diego, Los Angeles</p></div>
-<p class="note">From Instagram and Meta insights, December 30, 2026. Views for @dailymoveshoops and @darienmcclain1 include Facebook. Age, gender and location are for followers. The accounts may share some followers.</p></div></section>
+<p class="note">From Instagram and Meta insights, December 30, 2026. Views for @dailymoveshoops and @darienmcclain1 include Facebook. Age, gender and location are for followers. The accounts may share some followers.</p></details></div></section>
 
 <section class="about" id="about"><div class="in"><img src="img/smile.jpg" alt="Darien McClain smiling on a basketball court, black and white"><div>
 <h2>About me</h2>
@@ -121,11 +134,11 @@ footer .in{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px 24p
 <p>My passion is connecting the dots and creating. I love bringing the vibe and setting the tone for an event, and managing the project behind it. I take care of myself and I’m big on mentality, so expect my content to be about mentality, basketball or fitness.</p></div>
 <ul class="quals"><li>USA Basketball Gold License coach</li><li>ISSA certified personal trainer</li></ul></div></div></section>
 
-<section class="ball" id="basketball"><div class="in"><h2>Basketball</h2>
+<section class="ball drop" id="basketball"><div class="in"><details><summary><h2>Basketball</h2><span class="peek">Timeline and film</span><span class="chev" aria-hidden="true"></span></summary>
 <ol class="tl" id="tl"></ol>
-<p class="more"><a class="btn" href="https://www.youtube.com/playlist?list=PLrDk9uIcago7uuJ5afck40i3ZwpnFWzJR" target="_blank" rel="noopener">See all the film</a></p></div></section>
+<p class="more"><a class="btn" href="https://www.youtube.com/playlist?list=PLrDk9uIcago7uuJ5afck40i3ZwpnFWzJR" target="_blank" rel="noopener">See all the film</a></p></details></div></section>
 
-<section class="prod" id="career"><div class="in"><h2>Career</h2>
+<section class="prod drop" id="career"><div class="in"><details><summary><h2>Career</h2><span class="peek">Producer, creator, coach</span><span class="chev" aria-hidden="true"></span></summary>
 <p class="lead">Basketball taught me to lead people, stay locked in under pressure and execute when it matters. I bring that to live events, brand activations and content.</p>
 <ul class="tl cv">
 <li><p class="yr">2026 – now</p><div class="job"><h3>Freelance experiential producer</h3><p>For agencies and brands, Los Angeles</p><ul><li>Jordan Brand Space Jam activation at TwitchCon, with Game Seven Agency</li><li>Vendors, logistics, purchasing and budgets</li><li>On-site from load-in through strike</li></ul></div><div class="work film"><a href="https://www.linkedin.com/feed/update/urn:li:activity:7530683466745798656/" target="_blank" rel="noopener" class="still"><i><img loading="lazy" src="img/w-spacejam.jpg" alt=""></i><h4>Jordan Brand Space Jam at TwitchCon, with Game Seven Agency</h4></a><a href="https://www.instagram.com/reel/DaRQUGBB8oe/" target="_blank" rel="noopener" class="still"><i><img loading="lazy" src="img/w-pace.jpg" alt=""></i><h4>Pace Club, with ONA Creative</h4></a></div></li>
@@ -133,14 +146,14 @@ footer .in{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px 24p
 <li><p class="yr">2021 – 2025</p><div class="job"><h3>Project management</h3><p>Construction, BuildCore and Lessen</p><ul><li>Ran multiple job sites at once across Florida</li><li>Budgets, schedules and subcontractors from kickoff to closeout</li><li>Main point of contact for clients and field teams</li></ul></div></li>
 <li><p class="yr">2020 – now</p><div class="job"><h3>Founder, Daily Moves</h3><p>Coach, trainer, video storyteller</p><ul><li>Content and live events for sports and lifestyle brands, from concept to final delivery</li><li>Player training and mentality coaching</li><li>High school basketball coach in Santa Monica</li></ul></div><div class="work film"><a href="https://www.instagram.com/reel/DJVCWWIhdhb/" target="_blank" rel="noopener"><i><img loading="lazy" src="img/w-kusi.jpg" alt=""></i><h4>Good Business San Diego, KUSI</h4></a><a href="https://sdcitytimes.com/sports/2025/05/13/former-city-college-basketball-star-returns-to-work-with-the-next-generation/" target="_blank" rel="noopener" class="still"><i><img loading="lazy" src="img/w-citytimes.jpg" alt=""></i><h4>City Times feature</h4></a></div></li>
 <li><p class="yr">2018 – now</p><div class="job"><h3>Video producer</h3><p>Puzzle World, freelance</p><ul><li>Ideas, scripts, casting, budgets, crew, shoots and post</li><li>Started as video production manager, 2018 to 2020</li></ul></div><div class="work film"><a href="https://www.instagram.com/reel/DfNARoQBv6_/" target="_blank" rel="noopener"><i><img loading="lazy" src="img/w-redbull.jpg" alt=""></i><h4>Red Bull with Lethal Shooter</h4></a><a href="https://www.youtube.com/watch?v=gtc_tVFWZbY" target="_blank" rel="noopener"><i><img loading="lazy" src="img/w-afrob.jpg" alt=""></i><h4>Afro B, Fine Wine &amp; Hennessy</h4></a></div></li></ul>
-<p class="more"><a class="btn" href="https://www.linkedin.com/in/darienmcclain/" target="_blank" rel="noopener">Full history on LinkedIn</a></p></div></section>
+<p class="more"><a class="btn" href="https://www.linkedin.com/in/darienmcclain/" target="_blank" rel="noopener">Full history on LinkedIn</a></p></details></div></section>
 
-<section class="life" id="lifestyle"><div class="in"><h2>Lifestyle</h2>
+<section class="life drop" id="content"><div class="in"><details><summary><h2>Content</h2><span class="peek">Instagram reels and posts</span><span class="chev" aria-hidden="true"></span></summary>
 <div class="pics film">
 <a href="https://www.instagram.com/reel/DhPM25AIO0V/" target="_blank" rel="noopener"><i><img loading="lazy" src="img/ig-nike.jpg" alt="Darien holding a stack of Nike Basketball shoe boxes and gear"></i><h4>Nike Basketball unboxing</h4></a>
 <a href="https://www.instagram.com/p/DbzJQK0oox8/" target="_blank" rel="noopener"><i><img loading="lazy" src="img/ig-three.jpg" alt="Darien holding a basketball outside the Mamba Invitational"></i><h4>Three in a row at the Mamba Invitational</h4></a>
 <a href="https://www.instagram.com/p/DhgeYowCwCE/" target="_blank" rel="noopener"><i><img loading="lazy" src="img/ig-breakdown.jpg" alt="Darien breaking down a point guard’s game film"></i><h4>Point guard breakdown</h4></a>
-<a href="https://www.instagram.com/reel/Dbw6tYKoA2Y/" target="_blank" rel="noopener"><i><img loading="lazy" src="img/ig-mamba.jpg" alt="Darien filming the Mamba Invitational screen courtside"></i><h4>Inside the Mamba Invitational</h4></a></div></div></section>
+<a href="https://www.instagram.com/reel/Dbw6tYKoA2Y/" target="_blank" rel="noopener"><i><img loading="lazy" src="img/ig-mamba.jpg" alt="Darien filming the Mamba Invitational screen courtside"></i><h4>Inside the Mamba Invitational</h4></a></div></details></div></section>
 
 <section class="end" id="contact"><div class="in"><h2>Let’s get the ball rolling.</h2><p class="lead">Brand videos, collab posts, on-camera work, event coverage, training and speaking. Tell me what you’re working on.</p>
 <div class="mail"><a href="mailto:darienmcclain@dailymoves.co">darienmcclain@dailymoves.co</a><button class="btn w" id="copy" type="button">Copy email</button></div>
@@ -171,4 +184,8 @@ tabs.forEach((b,i)=>{b.onclick=()=>pick(b);b.onkeydown=e=>{const d={ArrowRight:1
 document.getElementById('tl').innerHTML=road.map(e=>`<li><p class="yr">${e.y}</p><div class="job"><h3>${e.t}</h3><p>${e.r}</p>${e.b.length?`<ul>${e.b.map(x=>`<li>${x}</li>`).join('')}</ul>`:''}${e.k?`<p class="clips">${e.k.map(([u,t])=>`<a href="${u}" target="_blank" rel="noopener">${t}</a>`).join('')}</p>`:''}</div>${e.f.length?`<div class="film">${e.f.map(([id,p,t,o])=>`<a href="${yt+id}" target="_blank" rel="noopener"><i><img loading="lazy" src="img/${p}.jpg" alt="" style="object-position:${o}"></i><h4>${t}</h4></a>`).join('')}</div>`:''}</li>`).join('');
 const c=document.getElementById('copy');
 c.addEventListener('click',async()=>{try{await navigator.clipboard.writeText('darienmcclain@dailymoves.co');c.textContent='Copied'}catch{c.textContent='Select the address to copy'}setTimeout(()=>c.textContent='Copy email',2000)});
+const drops=[...document.querySelectorAll('.drop details')],show=h=>{const d=h.length>1&&document.getElementById(h.slice(1))?.querySelector('details');if(d)d.open=true;return d};
+document.addEventListener('click',e=>{const a=e.target.closest('a[href^="#"]');if(a)show(a.getAttribute('href'))});
+addEventListener('hashchange',()=>show(location.hash));
+if(show(location.hash))document.querySelector(location.hash).scrollIntoView();
 }</script></body></html>
