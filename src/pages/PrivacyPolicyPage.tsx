@@ -92,7 +92,7 @@ export default function PrivacyPolicyPage() {
 
           <h2 className="text-xl font-bold mt-10 mb-4">5. Third-Party Services</h2>
           <p className="mb-6">
-            Our site may include links or integrations with platforms like Instagram, YouTube, TikTok, Stripe, or Skool. We are not responsible for the privacy practices of those third-party platforms. Please refer to their privacy policies for more information.
+            Our site may include links or integrations with platforms like Instagram, YouTube, TikTok, or Stripe. We are not responsible for the privacy practices of those third-party platforms. Please refer to their privacy policies for more information.
           </p>
 
           <h2 className="text-xl font-bold mt-10 mb-4">6. Data Security</h2>

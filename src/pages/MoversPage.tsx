@@ -7,7 +7,6 @@ import { WaitlistDialog, Waitlist } from "@/components/site/WaitlistDialog";
 import beachGroup from "@/assets/site/beach-group.jpg";
 import beachRun from "@/assets/site/beach-run.jpg";
 
-const SKOOL = "https://www.skool.com/dailymoves-locker-room-leaders-3057/about";
 const YOUTUBE = "https://www.youtube.com/@darienmcclain1";
 
 export default function MoversPage() {
@@ -45,10 +44,9 @@ export default function MoversPage() {
       </section>
 
       <section className="wrap" id="start">
-        <div className="section-head"><h2>Start today.</h2></div>
+        <div className="section-head"><h2>Your home base is right here.</h2></div>
         <div className="ways">
-          <Link to="/portal"><h3>Free member portal</h3><p>Set your targets and track your days.</p><ArrowRight /></Link>
-          <a href={SKOOL} target="_blank" rel="noopener noreferrer"><h3>Locker Room on Skool</h3><p>Training content, stories and conversation.</p><ArrowRight /></a>
+          <Link className="main" to="/portal"><h3>The member portal</h3><p>Community, targets and progress, all in one place.</p><ArrowRight /></Link>
           <a href={YOUTUBE} target="_blank" rel="noopener noreferrer"><h3>YouTube</h3><p>Training videos, vlogs and the story behind it.</p><ArrowRight /></a>
         </div>
       </section>

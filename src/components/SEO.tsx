@@ -12,7 +12,7 @@ const defaults = {
   siteName: 'Daily Moves',
   title: 'Daily Moves | Small moves create big change',
   description: 'A community, a journal and gear for anyone building a stronger mentality.',
-  image: '/favicon.png',
+  image: 'https://dailymoves.co/social.jpg',
   url: 'https://dailymoves.co',
 };
 
