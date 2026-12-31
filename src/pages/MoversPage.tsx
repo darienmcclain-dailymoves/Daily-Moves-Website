@@ -37,7 +37,7 @@ export default function MoversPage() {
       <section className="wrap belief">
         <img src={beachRun} alt="Three people running on the beach" loading="lazy" />
         <ul>
-          <li><h3>Small moves create big change.</h3><p>Nobody gets there in a day. You get there daily.</p></li>
+          <li><h3>Small moves today create big change tomorrow.</h3><p>Nobody gets there in a day. You get there daily.</p></li>
           <li><h3>Growth never stops.</h3><p>Progress gets celebrated here, and nobody is measured against you.</p></li>
           <li><h3>Your gifts are for people.</h3><p>When one person grows, they inspire others to grow too.</p></li>
         </ul>
